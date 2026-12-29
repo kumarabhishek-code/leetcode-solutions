@@ -17,3 +17,4 @@ LeetCode profile: https://leetcode.com/u/kumarabhishek-code/
 | 35 | Search Insert Position | Easy | [035-search-insert-position.py](035-search-insert-position.py) |
 | 58 | Length of Last Word | Easy | [058-length-of-last-word.py](058-length-of-last-word.py) |
 | 66 | Plus One | Easy | [066-plus-one.py](066-plus-one.py) |
+| 121 | Best Time to Buy and Sell Stock | Easy | [121-best-time-to-buy-and-sell-stock.py](121-best-time-to-buy-and-sell-stock.py) |
