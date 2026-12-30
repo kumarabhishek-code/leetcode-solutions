@@ -6,7 +6,7 @@ LeetCode profile: https://leetcode.com/u/kumarabhishek-code/
 
 ## Problems
 
-> Note: Problems 121, 125, 136, 169, 217, 242, 283, 344, 383 and 412 are prepared solutions — LeetCode submission is pending sign-in, so they are not yet marked Accepted on LeetCode.
+> Note: Problems 70, 88, 121, 125, 136, 168, 169, 171, 191, 217, 242, 283, 344, 383 and 412 are prepared solutions — LeetCode submission is pending sign-in, so they are not yet marked Accepted on LeetCode.
 
 | # | Problem | Difficulty | Status | Solution |
 |---|---------|------------|--------|----------|
@@ -20,10 +20,15 @@ LeetCode profile: https://leetcode.com/u/kumarabhishek-code/
 | 35 | Search Insert Position | Easy | Solved | [035-search-insert-position.py](035-search-insert-position.py) |
 | 58 | Length of Last Word | Easy | Solved | [058-length-of-last-word.py](058-length-of-last-word.py) |
 | 66 | Plus One | Easy | Solved | [066-plus-one.py](066-plus-one.py) |
+| 70 | Climbing Stairs | Easy | Prepared — submission pending sign-in | [070-climbing-stairs.py](070-climbing-stairs.py) |
+| 88 | Merge Sorted Array | Easy | Prepared — submission pending sign-in | [088-merge-sorted-array.py](088-merge-sorted-array.py) |
 | 121 | Best Time to Buy and Sell Stock | Easy | Prepared — submission pending sign-in | [121-best-time-to-buy-and-sell-stock.py](121-best-time-to-buy-and-sell-stock.py) |
 | 125 | Valid Palindrome | Easy | Prepared — submission pending sign-in | [125-valid-palindrome.py](125-valid-palindrome.py) |
 | 136 | Single Number | Easy | Prepared — submission pending sign-in | [136-single-number.py](136-single-number.py) |
+| 168 | Excel Sheet Column Title | Easy | Prepared — submission pending sign-in | [168-excel-sheet-column-title.py](168-excel-sheet-column-title.py) |
 | 169 | Majority Element | Easy | Prepared — submission pending sign-in | [169-majority-element.py](169-majority-element.py) |
+| 171 | Excel Sheet Column Number | Easy | Prepared — submission pending sign-in | [171-excel-sheet-column-number.py](171-excel-sheet-column-number.py) |
+| 191 | Number of 1 Bits | Easy | Prepared — submission pending sign-in | [191-number-of-1-bits.py](191-number-of-1-bits.py) |
 | 217 | Contains Duplicate | Easy | Prepared — submission pending sign-in | [217-contains-duplicate.py](217-contains-duplicate.py) |
 | 242 | Valid Anagram | Easy | Prepared — submission pending sign-in | [242-valid-anagram.py](242-valid-anagram.py) |
 | 283 | Move Zeroes | Easy | Prepared — submission pending sign-in | [283-move-zeroes.py](283-move-zeroes.py) |
