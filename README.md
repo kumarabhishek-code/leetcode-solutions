@@ -6,7 +6,7 @@ LeetCode profile: https://leetcode.com/u/kumarabhishek-code/
 
 ## Problems
 
-> Note: Problems 70, 88, 121, 125, 136, 168, 169, 171, 191, 217, 242, 283, 344, 383 and 412 are prepared solutions — LeetCode submission is pending sign-in, so they are not yet marked Accepted on LeetCode.
+> Note: Problems 70, 88, 121, 125, 136, 168, 169, 171, 191, 202, 203, 205, 206, 217, 219, 242, 283, 344, 383 and 412 are prepared solutions — LeetCode submission is pending sign-in, so they are not yet marked Accepted on LeetCode.
 
 | # | Problem | Difficulty | Status | Solution |
 |---|---------|------------|--------|----------|
@@ -29,7 +29,12 @@ LeetCode profile: https://leetcode.com/u/kumarabhishek-code/
 | 169 | Majority Element | Easy | Prepared — submission pending sign-in | [169-majority-element.py](169-majority-element.py) |
 | 171 | Excel Sheet Column Number | Easy | Prepared — submission pending sign-in | [171-excel-sheet-column-number.py](171-excel-sheet-column-number.py) |
 | 191 | Number of 1 Bits | Easy | Prepared — submission pending sign-in | [191-number-of-1-bits.py](191-number-of-1-bits.py) |
+| 202 | Happy Number | Easy | Prepared — submission pending sign-in | [202-happy-number.py](202-happy-number.py) |
+| 203 | Remove Linked List Elements | Easy | Prepared — submission pending sign-in | [203-remove-linked-list-elements.py](203-remove-linked-list-elements.py) |
+| 205 | Isomorphic Strings | Easy | Prepared — submission pending sign-in | [205-isomorphic-strings.py](205-isomorphic-strings.py) |
+| 206 | Reverse Linked List | Easy | Prepared — submission pending sign-in | [206-reverse-linked-list.py](206-reverse-linked-list.py) |
 | 217 | Contains Duplicate | Easy | Prepared — submission pending sign-in | [217-contains-duplicate.py](217-contains-duplicate.py) |
+| 219 | Contains Duplicate II | Easy | Prepared — submission pending sign-in | [219-contains-duplicate-ii.py](219-contains-duplicate-ii.py) |
 | 242 | Valid Anagram | Easy | Prepared — submission pending sign-in | [242-valid-anagram.py](242-valid-anagram.py) |
 | 283 | Move Zeroes | Easy | Prepared — submission pending sign-in | [283-move-zeroes.py](283-move-zeroes.py) |
 | 344 | Reverse String | Easy | Prepared — submission pending sign-in | [344-reverse-string.py](344-reverse-string.py) |
